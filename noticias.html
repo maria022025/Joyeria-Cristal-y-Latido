@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="img/favicon.ico">   
+        <link rel="stylesheet" href="css/style.css">
+        <title>Noticias</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="cabecera">
+                <nav class="navbar">
+                    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+                    <ul class="nav-links" id="nav-links">
+                      <li><a href="inicio.html">Inicio</a></li>
+                      <li><a href="quienes-somos.html">Quienes Somos</a></li>
+                      <li><a href="tienda.html">Tienda</a></li>                        
+                      <li><a href="noticias.html">Noticias</a></li>
+                      <li><a href="carrito.html">Carrito</a></li>
+                      <li><a href="mi-cuenta.html">Mi cuenta</a></li>
+                      <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div> 
+
+
+            <div class="encabezado">
+                <a href="inicio.html"><img src="img/logo.png" alt="logo corazón"></a>
+                <h1>CRISTAL Y LATIDO</h1>
+            </div>
+        </header>
+
+        <main> 
+
+            <div class="titulo">
+                <h1>NOTICIAS</h1>
+            </div>
+            
+            <div class="contenedor-noticias">
+
+                <div class="noticia">
+                    <img src="img/anillo-diamantes.png" data-text="Este impresionante anillo de zafiro presenta una gema central de un azul profundo y cautivador, cuidadosamente tallada para maximizar su brillo y pureza. Rodeado por un halo de diamantes relucientes, cada piedra refleja la luz con una intensidad deslumbrante, realzando la majestuosidad del zafiro. Una pieza que encarna el lujo y la sofisticación, diseñada para quienes buscan una joya única que combine belleza atemporal y elegancia incomparable." alt="anillo diamantes">
+                    <p class="principal">Elegancia Suprema: Anillo de Zafiro y Diamantes Brillantes</p>
+                    <p>Julio 2, 2025</p>
+                    <p>Este impresionante anillo de zafiro presenta una gema central de un azul profundo y cautivador, cuidadosamente tallada para maximizar su...</p>
+                    <a href="#">Read more</a>
+                </div>
+
+                <div class="noticia">
+                    <img src="img/anillo-rojo.png" data-text="Cada anillo cuenta una historia única, un símbolo eterno que une dos vidas en un compromiso lleno de promesas y sueños compartidos. En nuestra colección encontrarás desde delicados anillos de compromiso hasta alianzas que reflejan la complicidad y el estilo personal de cada pareja.
+                    Déjate inspirar por la belleza de nuestros diseños cuidadosamente seleccionados, donde el oro, las piedras preciosas y la artesanía se combinan para crear joyas que brillan tanto por fuera como por dentro.
+                    Descubre la pieza perfecta que marcará el comienzo de un nuevo capítulo en tu historia de amor." alt="anillo rojo">
+                    <p class="principal">Compromiso en Oro y Rosa: El Latido del Amor Eterno</p>
+                    <p>Julio 2, 2025</p>
+                    <p>Cada anillo cuenta una historia única, un símbolo eterno que une dos vidas en un compromiso lleno de promesas y...</p>
+                    <a href="#">Read more</a>
+                </div>
+
+                <div class="noticia">
+                    <img src="img/anillo-compromiso.png" data-text="Este anillo fusiona la elegancia del oro blanco con la calidez del oro rosa, creando un contraste delicado y sofisticado. Los diamantes engastados a lo largo de sus laterales aportan un brillo sutil que realza la pieza, mientras que el diamante central captura todas las miradas con su resplandor incomparable. Una joya pensada para celebrar momentos inolvidables, símbolo perfecto de amor y compromiso eterno." alt="anillo compromiso">
+                    <p class="principal">Donde El Oro Blanco Y Rosa Se Funden, Un Diamante Central y Laterales De Luz Eterna Sellan El Compromiso.</p>
+                    <p>Julio 2, 2025</p>
+                    <p>Este anillo fusiona la elegancia del oro blanco con la calidez del oro rosa, creando un contraste delicado y sofisticado....</p>
+                    <a href="#">Read more</a>
+                </div>
+            </div>
+
+            <div id="popup-noticia" class="popup-overlay" style="display: none;">
+                <div class="popup-content">
+                    <span class="popup-close-noticia">&times;</span>
+                    <img id="popup-noticia-image" src="" alt="" />
+                    <p id="popup-noticia-text"></p>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <div class="pie">
+                <a href="inicio.html"><img src="img/logo.png" alt="logo corazón"></a>
+                <a class="politica" href="terminos-y-condiciones.html">Términos y Condiciones</a>
+                <a class="politica" href="politica-de-privacidad.html">Política de Privacidad</a>
+            </div>
+        </footer>
+        
+        
+        <script>
+
+            // POPUP DE NOTICIAS
+            document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.noticia a').forEach((link) => {
+            link.addEventListener('click', function(event) {
+            event.preventDefault();
+
+            const noticia = this.closest('.noticia');
+            const img = noticia.querySelector('img');
+            const texto = img.dataset.text || noticia.querySelector('p')?.textContent || '';
+
+            document.getElementById('popup-noticia-image').src = img.src;
+            document.getElementById('popup-noticia-text').textContent = texto;
+
+            document.getElementById('popup-noticia').style.display = 'flex';
+            });
+            });
+
+            document.querySelector('.popup-close-noticia').addEventListener('click', () => {
+            document.getElementById('popup-noticia').style.display = 'none';
+            });
+
+            document.getElementById('popup-noticia').addEventListener('click', (e) => {
+            if (e.target.id === 'popup-noticia') {
+            e.currentTarget.style.display = 'none';
+            }
+            });
+            });
+
+        </script>
+
+        <script>
+                // Script para el menú hamburguesa 
+                const toggle = document.getElementById('menu-toggle');       
+                
+                const links = document.getElementById('nav-links');        
+              
+                toggle.addEventListener('click', () => {
+             
+                links.classList.toggle('show');
+                });
+          </script>
+                
+    </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="img/favicon.ico">   
+        <link rel="stylesheet" href="css/style.css">
+        <title>Contacto</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="cabecera">
+                <nav class="navbar">
+                    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+                    <ul class="nav-links" id="nav-links">
+                      <li><a href="inicio.html">Inicio</a></li>
+                      <li><a href="quienes-somos.html">Quienes Somos</a></li>
+                      <li><a href="tienda.html">Tienda</a></li>                        
+                      <li><a href="noticias.html">Noticias</a></li>
+                      <li><a href="carrito.html">Carrito</a></li>
+                      <li><a href="mi-cuenta.html">Mi cuenta</a></li>
+                      <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="encabezado">
+                <a href="inicio.html"><img src="img/logo.png" alt="logo corazón"></a>
+                <h1>CRISTAL Y LATIDO</h1>
+            </div>
+        </header>
+
+        <main>
+
+            <div class="titulo">
+                <h1>CONTACTO</h1>
+            </div> 
+
+            <div class="contact">                                
+                <div class="direccion">
+                    <p>Calle Topacio, 2 28021 Madrid</p>
+                    <p>Teléfono: <a href="#">662 283 248</a></p>
+                    <p>Email: <a href="#">contacto@cristalylatido.com</a></p>
+                </div>
+                <div class="horario">
+                    <p>Lunes a Viernes: 10.00 - 14.00 / 17.00 - 20.00</p>
+                    <p>Sábados: 10.00 / 14.00</p>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3040.675049883062!2d-3.6892644251379405!3d40.349553971450426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4226c1743aaaab%3A0x6cb09ff5ee5af419!2sC.%20de%20Topacio%2C%202%2C%20Villaverde%2C%2028021%20Madrid!5e0!3m2!1ses!2ses!4v1752592664369!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </main>
+
+        <footer>
+            <div class="pie">
+                <a href="inicio.html"><img src="img/logo.png" alt="logo corazón"></a>
+                <a class="politica" href="terminos-y-condiciones.html">Términos y Condiciones</a>
+                <a class="politica" href="politica-de-privacidad.html">Política de Privacidad</a>
+            </div>
+        </footer>
+        
+        <script>
+                // Script para el menú hamburguesa 
+                const toggle = document.getElementById('menu-toggle');       
+                
+                const links = document.getElementById('nav-links');        
+              
+                toggle.addEventListener('click', () => {
+             
+                links.classList.toggle('show');
+                });
+          </script>
+        
+    </body>
+</html>

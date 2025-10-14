@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristal y Latido</title>
+
+  <!-- Google Fonts: Bodoni Moda -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <style>
+    :root {
+      --color-principal: #ffffff;
+      --color-acento: #2E9EAD82;
+      --tipografia: 'Bodoni Moda', serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  
+    }
+
+    body {
+      background-image: url(img/portada-sin-fondo.png);
+      background-position: center;
+      width: 100%;
+      font-family: var(--tipografia);
+      color: #000;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+
+    .hero {
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1.2s ease, transform 1.2s ease;
+    }
+
+    .hero.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: white;
+    }
+
+    p {
+      font-style: italic;
+      font-size: 1.5rem;
+      color: white;
+    }
+
+    .btn {
+        font-family: 'Bodoni Moda', serif;
+        font-size: 1.1rem;
+        padding: 0.55rem 1rem;
+        color: #2E9EAD;
+        background-color: #ffffff;
+        border: 2px solid #2E9EAD82;
+        border-radius: 50px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        cursor: pointer;
+        transition: all 0.4s ease-in-out;
+        backdrop-filter: blur(2px);
+        margin-top: 20px;
+    }
+
+    .btn:hover {
+        background-color: #2E9EAD20; /* Un toque más de color, muy sutil */
+        color:white;
+        border-color: #2E9EAD;
+    }
+
+      .decor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: linear-gradient(200deg,#2E9EAD, transparent);
+        z-index: -9999;
+        overflow: hidden;
+      }
+
+      .decor::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 100px;
+        height: 100px;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(circle, #ffffff 20%, #ffffffaa 50%, transparent 70%);
+        border-radius: 50%;
+        animation: pulsoEstrella 2s ease-in-out infinite;
+        filter: blur(30px);
+        opacity: 1;
+      
+        z-index: 0;
+      }
+
+  @keyframes pulsoEstrella {
+    0% {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 0.5;
+    }
+    50% {
+      transform: translate(-50%, -50%) scale(1.5);
+      opacity: 1;
+    }
+    100% {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 0.8;
+    }
+  }
+
+  </style>
+</head>
+<div class="decor"></div>
+
+<body>
+  <!-- Hero principal -->
+  <div class="hero" id="hero">
+    <h1>Cristal y Latido</h1>
+    <p>¡Déjate sorprender!</p>
+    <a href="inicio.html">
+      <button class="btn">¡Bienvenidos!</button>
+    </a>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // Animación de entrada suave
+    window.addEventListener('load', () => {
+      const hero = document.getElementById('hero');
+      setTimeout(() => {
+        hero.classList.add('visible');
+      }, 300);
+    });
+  </script>
+
+</body>
+</html>

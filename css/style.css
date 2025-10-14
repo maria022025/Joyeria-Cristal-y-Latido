@@ -1,0 +1,836 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Playfair;
+}
+
+
+/*CSS para página Inicio*/
+
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:white;
+    padding: 50px 0px;
+    }    
+
+    .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    }
+
+    .nav-links li a {
+    color: black;
+    text-decoration: none;
+    }
+
+    .nav-links li a:hover{
+    color: #108292A6;
+    }
+
+    .menu-toggle {
+    display: none;
+    font-size: 26px;
+    background: none;
+    border: none;
+    color: black;
+    cursor: pointer;
+    }
+
+
+.encabezado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    margin-top: 20px;
+}
+.encabezado img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    box-shadow: 0 0 20px 10px rgba(16, 130, 146, 0.64);;
+    transition: transform 0.3s ease;
+}
+.encabezado img:hover{
+    transform: scale(1.2);
+}
+.encabezado h1{
+    font-size: 50px;
+    color: #108292A6;
+    text-decoration: none;
+}
+.lema h2{
+    font-size: 25px;
+    color: #108292A6;
+    margin-top: 50px;
+    text-align: center;
+}
+.bienvenidos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 0px;
+}
+.exhibidor img{
+    width: 80%; 
+    transition: transform 0.3s ease;  
+    margin-left: 10%;
+    margin-right: 0;
+}
+.exhibidor img:hover{
+    transform: scale(1.2);
+}
+.texto-bienvenidos{
+    margin-right: 10%;
+    width: 100%;
+    margin-left: 0;
+}
+.texto-bienvenidos h2{
+    font-size: 35px;
+    color: black;
+    margin-bottom: 50px;
+}
+.texto-bienvenidos p{
+    font-size: 22px;
+    color: #18734a;
+    margin-bottom: 50px;
+}
+.visitar{
+    padding: 10px 35px;
+    border-radius: 40px;
+    color: #18734a;    
+    background-color: #108292A6;
+    font-size: 20px;
+    text-decoration: underline;
+    border: none;
+    margin-left: 30%;   
+}
+.visitar:hover{
+    background-color:#18734a;
+    color: white;
+    text-decoration: none;
+}
+.refleja{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;    
+}
+.refleja-texto{
+    margin-right: 0;
+    width: 70%;
+    margin-left: 10%;
+}
+.refleja-texto h2{
+    font-size: 35px;
+    color: black;
+    margin-bottom: 50px;
+}
+.refleja-texto p{
+    font-size: 22px;
+    color: #18734a;
+    margin-bottom: 50px;
+}
+.refleja-texto .destacado{
+    font-size: 22px;
+    font-weight: bold;
+    color: #18734a;
+}
+.refleja-img img{
+    width: 60% ; 
+    transition: transform 0.3s ease;  
+    margin-left: 20%;
+    margin-right: 0;
+    margin-bottom: 50px;
+}
+.refleja-img img:hover{
+    transform: scale(1.2);
+}
+.visitar-tienda{
+    padding: 10px;
+    border-radius: 40px;
+    color: #18734a !important;    
+    background-color: #108292A6;
+    font-size: 20px;
+    text-decoration: underline;
+    border: none;
+    margin-left: 40%;
+    margin-right: 40%;   
+    margin-top: 150px;
+    text-align: center; 
+}
+.visitar-tienda a{
+    color: #18734a !important; 
+}
+.visitar-tienda:hover{
+    background-color: #18734a;
+    color: white !important;
+    text-decoration: none;
+}
+.visitar-tienda a:hover{
+    color: white !important;
+    text-decoration: none;
+}
+.pie{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20%;
+    padding: 4%;
+    background: linear-gradient(to bottom, #71e2dea6, rgb(69, 187, 193));
+    margin-top: 150px;
+}
+.pie img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    box-shadow: 0 0 20px 10px rgba(16, 130, 146, 0.64);;
+    transition: transform 0.3s ease; 
+}
+.pie img:hover{
+    transform: scale(1.2);
+}
+.politica{
+    font-size: 25px;
+    text-decoration: none;
+    color: #18734a;
+    margin-left: 30px;
+}  
+.politica:hover{
+    color: white;
+} 
+
+
+/*CSS para página Quiénes Somos*/
+
+.quienes{
+    margin-top: 50px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.quienes h1{
+    font-size: 40px;
+    color: #108292A6;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.quienes p{
+    font-size: 25px;
+    color: #18734a;
+    text-align: center; 
+    margin-bottom: 30px;  
+}
+.destacado{
+    font-weight: bold;
+}
+.foto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px; 
+    margin-bottom: -50px;   
+}
+.foto img{
+    width: 30%;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;     
+}
+.foto img:hover{
+     transform: scale(1.2);
+}
+.foto p{
+    margin-top: 30px; 
+    font-size: 25px;
+    color: #18734a;
+}
+.visit{
+    padding: 10px;
+    border-radius: 40px;
+    color: #18734a !important;    
+    background-color: #108292A6;
+    font-size: 20px;
+    text-decoration: underline;
+    border: none;
+    margin-left: 40%;
+    margin-right: 40%;   
+    margin-top: 150px;
+    text-align: center; 
+}
+.visit a{
+    color: #18734a !important;
+     
+}
+.visit:hover{
+    background-color: #18734a;
+    color: white !important;
+    text-decoration: none;
+}
+.visit a:hover{
+    color: white !important;
+    text-decoration: none;
+}
+
+
+/*CSS para página de Términos y Condiciones*/
+
+.condiciones{
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+
+}
+.condiciones h1{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 80px;
+}
+.condiciones p{
+    color: #18734a;
+    margin-top: 30px;    
+    font-size: 25px;
+}
+.terminos{
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+}
+.terminos p{
+    color: #18734a;
+    margin-top: 30px;    
+    font-size: 25px;
+}
+.terminos ul li{
+    font-size: 25px;
+    color: #18734a;
+    margin-left: 80px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+
+/*CSS para página de Política de Privacidad*/
+
+.politicas{
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+}
+.politicas h1{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 80px;
+}
+.politicas p{
+    color: #18734a;
+    margin-top: 30px;    
+    font-size: 25px;
+}
+.privacidad{
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+}
+.privacidad p{
+    color: #18734a;
+    margin-top: 30px;    
+    font-size: 25px;
+}
+.privacidad ul li{
+    font-size: 25px;
+    color: #18734a;
+    margin-left: 80px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+
+/*CSS para página de Contacto*/
+
+h1{
+    font-size: 40px;
+    text-align: center;
+    text-decoration: underline;
+    color: #108292A6;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+.map-container {  
+  position: relative;
+  width: 100%;
+  max-width: 60%; /* o el tamaño que prefieras */
+  margin: 0 auto;    /* centra el mapa horizontalmente */
+  padding-bottom: 56.25%; /* proporción 16:9 */
+  height: 150px;
+  overflow: hidden;
+}
+.map-container iframe {
+  position: absolute; 
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+
+/*CSS para página de Mi Cuenta*/
+
+
+.datos h2{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-bottom: 50px;
+}
+.datos{
+    font-size: 20px;
+    font-weight: lighter;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+#nombre{
+    padding: 15px;
+    width: 100%;
+    border: none; 
+    background-color: rgba(16, 130, 146, 0.20);;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#clave{
+    padding: 15px;
+    width: 100%;
+    border: none; 
+    background-color: rgba(16, 130, 146, 0.20);;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+button{
+    font-size: 15px;
+    padding: 18px;
+    background-color:#108292A6;
+    border-radius: 30px;
+    border: none;
+    color: black;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+button:hover{
+    background-color: #18734a;
+    color: white;
+}
+
+
+/*CSS para página del Carrito*/
+
+.carrito p{
+    font-size: 20px;
+    color: white;
+    background-color: #108292A6;
+    padding: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+.carrito a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: lightgray;
+    margin-left: 10%;
+}
+.carrito a:hover{
+    background-color: rgb(194, 186, 186);
+}
+
+
+/*CSS para pagina de la Tienda*/
+
+.menu-secundario ul{    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.menu-secundario ul li{
+    font-size: 18px;
+    list-style-type: none;    
+}
+.menu-secundario ul li a{
+    text-decoration: none;
+    color: black;
+}
+.menu-secundario ul li a:hover{
+    color: #108292A6;
+}
+.titulo h1{
+    font-size: 45px;
+    text-align: center;
+    color: #108292A6;
+    text-decoration: none !important;
+    
+}
+
+/*CSS para las secciones de la Tienda*/
+
+#anillos h2{
+    font-size: 40px;
+    color: black;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    margin-left: 150px;
+}
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas */
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+.item{
+    background: #f5f5f5;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    cursor: pointer;
+}
+.item:hover{
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+    transform: scale(1.2);
+}
+
+.item img{
+    width: 100%;           /* mantiene el ancho del contenedor */
+    height: 200px;         /* fuerza una altura igual en todas */
+    object-fit: cover;     /* recorta el exceso sin distorsionar */
+    border-radius: 6px;      
+}
+
+.item p{
+    margin: 10px 0;
+}
+
+.item a{
+    padding: 5px 10px;
+    background-color:#108292A6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.item a:hover {
+    background-color:#18734a;
+}
+.popup-price {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.popup-add {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.popup-add:hover {
+  background-color: #0056b3;
+}
+
+
+#collares h2{
+    font-size: 40px;
+    color: black;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    margin-left: 150px;
+}
+
+#pulseras h2{
+    font-size: 40px;
+    color: black;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    margin-left: 150px;
+}
+
+#relojes h2{
+    font-size: 40px;
+    color: black;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    margin-left: 150px;
+}
+
+/*CSS para página de Noticias*/
+
+.contenedor-noticias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+.noticia{
+    background: #f5f5f5;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+.noticia:hover{
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+    transform: scale(1.2);
+}
+
+.noticia img{
+    width: 100%;           /* mantiene el ancho del contenedor */
+    height: 200px;         /* fuerza una altura igual en todas */
+    object-fit: cover;     /* recorta el exceso sin distorsionar */
+    border-radius: 6px;      
+}
+
+.noticia p{
+    margin: 10px 0;
+}
+
+.noticia a{
+    padding: 5px 10px;
+    background-color:#108292A6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.noticia a:hover {
+    background-color:#18734a;
+}
+.principal{
+    font-size: 25px;
+    color: #18734a;
+}
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+.popup-content {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 30px;
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  overflow-y: auto;
+}
+.popup-content img {
+  max-width: 80%;
+  max-height: 200px;
+  height: auto;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+.popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+#popup-text {
+  margin-top: 10px;
+  text-align: center;
+  color: black;
+}
+
+
+
+/* Responsive */
+    @media (max-width: 768px) {
+
+        /*CSS del menú hamburguesa*/
+        .menu-toggle {
+            display: block;
+            background: none;
+
+        }
+
+        .nav-links {
+            display: none;
+            flex-direction: column;
+            background: none;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            width: 150px;
+            padding: 10px;
+            font-size: 15px;
+        }
+
+        .nav-links.show {
+            display: flex;
+            background: none;
+        }
+
+        /*CSS responsive página Inicio*/
+
+        .encabezado{
+            gap: 10px;          
+            
+        }
+        .encabezado h1{
+            font-size: 30px;
+        }
+        .lema h2{
+            font-size: 20px;
+            margin-right: 20px;
+            margin-left: 50px;
+        }
+        .bienvenidos{
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;            
+        }
+        .exhibidor img{
+            width: 100%;
+            margin-bottom: 20px;
+                     
+        }
+        .texto.bienvenidos{
+            text-align: center;
+        }
+        .texto-bienvenidos h2{
+            font-size: 20px;
+            text-align: center;           
+        }
+        .texto-bienvenidos p{
+            font-size: 18px;
+            text-align: center;
+        }
+        .refleja{
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 150px;
+        }
+        .refleja-img{
+            width: 80%;
+            margin-bottom: 30px;
+        }
+        .refleja h2{
+            font-size: 20px;
+            text-align: center;
+        }
+        .refleja p{
+            font-size: 18px;
+        }
+        .destacado{
+            font-size: 18px;
+        }
+        .visitar-tienda{
+            font-size: 20px;
+            padding: 10px;
+            margin-right: 30%;
+            margin-left: 30%;
+        }
+        .pie{
+            gap: 10px;
+        }
+        .pie a{
+            width: 5%;
+            margin-right: 10%;
+            margin-left: 10%;           
+        }
+        .politica{
+            font-size: 5px;
+        }
+
+        /*CSS responsive página quiénes somos*/
+
+        .titulo h1{
+            font-size: 30px;
+            margin-top: -50px;
+        }
+        .quienes p{
+            font-size: 18px;           
+        }
+        .foto img{
+            width: 40%;
+            text-align: center;
+        }
+        .foto p{
+            font-size: 18px;
+            margin-left: 20%;
+            margin-right: 10%;
+            text-align: center;
+        }
+        .visit{
+            margin-left: 30%;
+            margin-right: 30%;
+        }
+
+        /*CSS responsive para página Tienda*/
+
+        .contenedor{
+            grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+            margin-left: 40px;
+        }
+        #anillos h2{
+            margin-top: 40px;
+        }
+
+        /*CSS responsive para página Noticias*/
+
+        .contenedor-noticias{
+             grid-template-columns: repeat(1, 1fr); /* 1 columna */
+             margin-left: 10%;
+        }
+
+        /*CSS para página Contacto*/
+
+        .contact{
+            flex-direction: column;            
+        }
+        .horario{
+            margin-top: -150px;
+            margin-left: 50px;
+        }
+        
+    }
+
